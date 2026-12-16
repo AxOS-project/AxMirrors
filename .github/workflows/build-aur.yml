@@ -18,6 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: archlinux:latest
+      credentials:
+        username: ${{ secrets.DOCKER_USER }}
+        password: ${{ secrets.DOCKER_TOKEN }}
 
     steps:
       - name: Checkout
